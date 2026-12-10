@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.13.1](https://github.com/modelcontextprotocol/rust-sdk/compare/rmcp-v3.13.0...rmcp-v3.13.1) - 2026-12-10
+
+### Fixed
+
+- *(test)* make two tests pass on Windows ([#1618](https://github.com/modelcontextprotocol/rust-sdk/pull/1618))
+- *(test)* time out stalled stdio reads per line ([#1616](https://github.com/modelcontextprotocol/rust-sdk/pull/1616))
+- *(service)* log service start, not initialize ([#1617](https://github.com/modelcontextprotocol/rust-sdk/pull/1617))
+- *(service)* keep cancellation writes from blocking request timeouts ([#1531](https://github.com/modelcontextprotocol/rust-sdk/pull/1531))
+- *(transport)* compare integer Mcp-Param headers numerically ([#1593](https://github.com/modelcontextprotocol/rust-sdk/pull/1593))
+
 ## [3.13.0](https://github.com/modelcontextprotocol/rust-sdk/compare/rmcp-v3.12.1...rmcp-v3.13.0) - 2026-12-09
 
 ### Added
